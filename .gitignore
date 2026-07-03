@@ -1,0 +1,8 @@
+# Ignore sensitive CSV files
+*.csv
+CONFIDENTIAL_QA_Analyst_*.csv
+
+# Ignore local settings
+send_progress.json
+temp_check.png
+temp_number.png
